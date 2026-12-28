@@ -1,0 +1,9 @@
+{
+  "_owner": "Ariadna",
+  "_description": "Sandboxed write target for simulate_booking() (initialize as [] or {\"bookings\": []} when implementing).",
+  "_should_include": [
+    "Local simulation records only (never real bookings or payments)",
+    "Fields per record: operation_id (idempotency), booking_reference, venue_id, date, time_window, approved_plan_id, status, timestamp",
+    "Must support checking for duplicate operation_id and slot conflicts before writing"
+  ]
+}

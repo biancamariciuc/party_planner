@@ -1,0 +1,9 @@
+{
+  "_owner": "Ariadna",
+  "_description": "Sandboxed write target for simulate_invitations() (initialize as [] or {\"invitations\": []} when implementing).",
+  "_should_include": [
+    "Local simulation log only (never sends real emails/messages)",
+    "Fields per record: operation_id (idempotency), event_details, invitation_text, approved_recipient_list, per_recipient_delivery_status, timestamp",
+    "Must reject missing contacts, excluded recipients (e.g., Ioana in a surprise party), or invalid approval"
+  ]
+}

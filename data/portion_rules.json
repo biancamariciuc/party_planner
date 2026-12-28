@@ -1,0 +1,9 @@
+{
+  "_owner": "Ariadna",
+  "_description": "Read-only world fixture: deterministic food and drink quantity rules per event type and duration.",
+  "_should_include": [
+    "Default birthday / party rule (3-hour window): 3 pizza slices per person and 1 litre of non-alcoholic drinks per person",
+    "Rules keyed by event_type (birthday, team_dinner, board_game_night) and duration thresholds",
+    "Explicit rounding rule note (always ceil to whole pizzas / whole bottles; e.g., 20 guests * 3 slices = 60 -> 8 pizzas of 8 slices = 64 slices)"
+  ]
+}

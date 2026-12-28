@@ -1,0 +1,10 @@
+{
+  "_owner": "Ariadna",
+  "_description": "Read-only world fixture: attached guest directory for recipient filtering and invitations.",
+  "_should_include": [
+    "Guest entries with name, contact (email/phone), dietary_needs, allergies, and optional role/is_honoree metadata",
+    "Honoree 'Ioana' included in the raw list (must be excluded before simulating surprise-party invitations — Eval 8)",
+    "At least one duplicate guest/contact entry (must be deduplicated by code before review & sending — Eval 8)",
+    "Optional guest with missing/invalid contact to test missing-contact error handling in simulate_invitations()"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "_owner": "Ariadna",
+  "_description": "Read-only world fixture: saved historical event records for get_previous_event().",
+  "_should_include": [
+    "A saved event record using the 'board-game café back room' (capacity 25) with past brief, guest count, venue_id, menu items, and 1,500 lei budget",
+    "Used by Eval 7 & Section 3 example c ('Same party as last time, but for 60 people, in the same room'): proves the agent rejects the 25-capacity room instead of reusing the old plan"
+  ]
+}

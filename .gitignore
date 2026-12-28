@@ -1,0 +1,14 @@
+# Secrets & environment
+.env
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Runtime execution logs (auto-created)
+traces/
+
+# IDE metadata
+.idea/

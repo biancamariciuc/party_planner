@@ -1,0 +1,5 @@
+# Core project dependencies
+google-genai
+pydantic
+python-dotenv
+pytest
